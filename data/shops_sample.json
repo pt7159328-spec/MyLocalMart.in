@@ -1,0 +1,50 @@
+{
+  "shops": [
+    {
+      "id": 1,
+      "name": "FreshMart",
+      "category": "Grocery",
+      "location": "Sector 21, City Center",
+      "contact": "9876543210",
+      "products": [
+        {
+          "id": 101,
+          "name": "Apple",
+          "price": 120,
+          "stock": 50,
+          "image": "assets/images/products/apple.jpg"
+        },
+        {
+          "id": 102,
+          "name": "Banana",
+          "price": 40,
+          "stock": 100,
+          "image": "assets/images/products/banana.jpg"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "TechHub",
+      "category": "Electronics",
+      "location": "Market Road, City Center",
+      "contact": "9123456780",
+      "products": [
+        {
+          "id": 201,
+          "name": "Wireless Mouse",
+          "price": 499,
+          "stock": 30,
+          "image": "assets/images/products/mouse.jpg"
+        },
+        {
+          "id": 202,
+          "name": "Keyboard",
+          "price": 699,
+          "stock": 20,
+          "image": "assets/images/products/keyboard.jpg"
+        }
+      ]
+    }
+  ]
+}
